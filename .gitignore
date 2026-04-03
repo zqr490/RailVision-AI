@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Database
+*.db
+*.db-wal
+*.db-shm
+
+# Node
+frontend/node_modules/
+frontend/dist/
+
+# Detection outputs
+snapshots/
+_frames/
+_rec/
+
+# Videos (too large for git)
+uploads/*.mp4
+video/*.mp4
+
+# Demo recordings
+*.webm
+ai_demo.mp4
+full_demo.mp4
+final_demo.mp4
+demo_screen_recording.*
+screen_*.png
+
+# Reference projects (cloned separately)
+reference_projects/
+
+# System files
+.efc_*
+*.pt
+/tmp/
